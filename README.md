@@ -1,5 +1,7 @@
 # Stockify AI — AI Investment Analyst Agent
 
+🚀 **Live Demo:** [research-assistant-seven-steel.vercel.app](https://research-assistant-seven-steel.vercel.app)
+
 Stockify AI is an intelligent investment research assistant that leverages an autonomous AI agent to perform real-time web research, analyze financial metrics, and deliver structured investment recommendations (**INVEST** or **PASS**) for any company.
 
 ---
